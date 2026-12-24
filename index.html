@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>من ياتو ناحية؟ — محمد محمود الريح</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Split Top Bar -->
+  <header class="site-header sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-4 min-w-0">
+        <a href="#top" class="text-white font-black text-base sm:text-lg whitespace-nowrap" data-i18n="brand_title">من ياتو ناحية؟</a>
+        <span class="hidden sm:inline text-white/75 text-xs font-bold whitespace-nowrap" data-i18n="brand_author">محمد محمود الريح</span>
+      </div>
+
+      <nav class="hidden lg:flex items-center gap-5 text-xs font-bold text-white">
+        <a href="#supply" class="hover:underline" data-i18n="nav_supply">Sinaloa / CJNG / CDG</a>
+        <a href="#routes" class="hover:underline" data-i18n="nav_routes">طرق التعاطي</a>
+        <a href="#clinical" class="hover:underline" data-i18n="nav_clinical">الجانب الطبي</a>
+        <a href="#analytics" class="hover:underline" data-i18n="nav_analytics">التحليلات</a>
+        <a href="#quiz" class="hover:underline" data-i18n="nav_quiz">الاختبار</a>
+      </nav>
+
+      <div class="flex items-center gap-1 shrink-0" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ar" class="lang-btn active">عربي</button>
+        <button type="button" data-lang-btn="en" class="lang-btn">EN</button>
+        <button type="button" data-lang-btn="both" class="lang-btn">AR+EN</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- True 50/50 Split Hero (Right = Clinical Medical | Left = Caricature Street Supply in RTL) -->
+  <section id="top" class="hero-split">
+    <!-- Clinical Side -->
+    <div class="hero-pane-right" style="background-image: url('assets/surgery_team.jpg');">
+      <div class="hero-inner text-slate-900">
+        <p class="text-xs font-extrabold uppercase tracking-wider text-sky-800 mb-1" data-i18n="hero_right_tag">الجانب الطبي — علم الأوبئة</p>
+        <h2 class="text-2xl sm:text-4xl font-black text-slate-950 mb-2" data-i18n="hero_right_title">انتقال العدوى عبر الدم (Bloodstream)</h2>
+        <p class="text-xs sm:text-sm text-slate-800 max-w-md mb-4 leading-relaxed" data-i18n="hero_right_desc">إعداد وتقديم محمد محمود الريح: مراجعة علمية موثقة من NIDA وCDC وWHO لآليات انتقال HIV وHCV وHBV والسيلان.</p>
+        <a href="#clinical" class="btn-flat-clinical" data-i18n="cta_clinical">عرض القسم الطبي</a>
+      </div>
+    </div>
+
+    <!-- Supply / Caricature Side -->
+    <div class="hero-pane-left" style="background-image: url('assets/cartel_comic_hero.jpg');">
+      <div class="hero-inner text-stone-100">
+        <p class="text-xs font-extrabold uppercase tracking-wider text-orange-400 mb-1" data-i18n="hero_left_tag">سلاسل التوريد — بيانات DEA</p>
+        <h1 class="text-3xl sm:text-5xl font-black text-white mb-2" data-i18n="hero_left_title">من ياتو ناحية؟</h1>
+        <p class="bilingual-sub text-sm font-bold text-orange-200 mb-2" dir="ltr">From Which Angle? — Sinaloa / CJNG / CDG</p>
+        <p class="text-xs sm:text-sm text-stone-200 max-w-md mb-4 leading-relaxed" data-i18n="hero_left_desc">توثيق دور Sinaloa Cartel (CDS) وCJNG وCDG (Los Metros) في توريد الكوكايين والهيروين وخلطهما بالفنتانيل بدافع الربح.</p>
+        <a href="#supply" class="btn-flat-street" data-i18n="cta_supply">ملفات Sinaloa وCJNG</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="split-seam-bar"></div>
+
+  <!-- 50/50 Editorial Split Grid: Left/Right Content Mirrors the Visual Concept -->
+  <main class="grid lg:grid-cols-2">
+
+    <!-- SUPPLY / STREET COLUMN -->
+    <section id="supply" class="band-street p-6 sm:p-10 border-b lg:border-b-0 lg:border-inline-end border-stone-800 space-y-8">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-orange-400" data-i18n="supply_eyebrow">تقارير DEA 2024–2025 وUNODC 2025</p>
+        <h2 class="text-2xl sm:text-3xl font-black text-white mt-1" data-i18n="supply_title">Sinaloa Cartel وCJNG وCártel del Golfo</h2>
+        <p class="text-sm text-stone-300 mt-2 leading-relaxed" data-i18n="supply_desc">تركّز هذه التنظيمات على العائد المالي فقط، وتقوم بخلط الهيروين والكوكايين بمواد صناعية رخيصة وقاتلة مثل الفنتانيل والزيلازين.</p>
+      </div>
+
+      <!-- Caricature Editorial Artwork -->
+      <figure class="card-flat-street overflow-hidden">
+        <img src="assets/cartel_supply_comic.jpg" alt="Transnational trafficking routes editorial illustration" class="w-full h-60 object-cover cursor-pointer" data-lightbox="assets/cartel_supply_comic.jpg" data-caption="رسم تحريري يوضح سلاسل النقل والتهريب عبر الحدود والموانئ" />
+        <figcaption class="px-4 py-2.5 text-xs text-stone-300 border-t border-stone-800" data-i18n="comic_caption">رسم تحريري: ممرات التهريب البحرية والبرية (مصدر البيانات: تقارير DEA الوطنية).</figcaption>
+      </figure>
+
+      <!-- Named Organization Cards (Flat, Zero Glow) -->
+      <div class="space-y-4">
+        <article class="card-flat-street p-5">
+          <div class="flex items-baseline justify-between gap-2 border-b border-stone-800 pb-2 mb-2">
+            <h3 class="text-base font-black text-orange-300">Cártel de Sinaloa (CDS)</h3>
+            <span class="text-xs font-bold text-stone-400">47+ دولة</span>
+          </div>
+          <p class="text-xs sm:text-sm text-stone-300 leading-relaxed" data-i18n="cds_desc">وفقاً لتقرير DEA 2024–2025، ينشط كارتل سينالوا في 47 دولة على الأقل، ويسيطر على سلاسل إنتاج وتهريب الكوكايين والهيروين والميثامفيتامين والفنتانيل غير المشروع مع خلطه بالزيلازين لتعظيم الربح.</p>
+        </article>
+
+        <article class="card-flat-street p-5">
+          <div class="flex items-baseline justify-between gap-2 border-b border-stone-800 pb-2 mb-2">
+            <h3 class="text-base font-black text-orange-300">CJNG (Cártel de Jalisco Nueva Generación)</h3>
+            <span class="text-xs font-bold text-stone-400">DEA Sept 2025</span>
+          </div>
+          <p class="text-xs sm:text-sm text-stone-300 leading-relaxed" data-i18n="cjng_desc">في عملية لـ DEA استمرت 5 أيام (22–26 سبتمبر 2025)، صودر من عمليات CJNG: 22,842 كجم كوكايين، و33 كجم هيروين، و92.4 كجم فنتانيل، و1,157,672 حبة مزورة، و6,062 كجم ميثامفيتامين.</p>
+        </article>
+
+        <article class="card-flat-street p-5">
+          <div class="flex items-baseline justify-between gap-2 border-b border-stone-800 pb-2 mb-2">
+            <h3 class="text-base font-black text-orange-300">Cártel del Golfo (CDG / Los Metros)</h3>
+            <span class="text-xs font-bold text-stone-400">16 ولاية</span>
+          </div>
+          <p class="text-xs sm:text-sm text-stone-300 leading-relaxed" data-i18n="cdg_desc">بحسب تقييم DEA 2025، تعمل فصائل CDG (خصوصاً Los Metros) في حماية ونقل الشحنات عبر الحدود، وينشط مرتبطوها في نحو 16 ولاية أمريكية.</p>
+        </article>
+      </div>
+
+      <!-- Routes of Administration Table ("من ياتو ناحية؟") -->
+      <div id="routes" class="pt-4">
+        <h3 class="text-xl font-black text-white mb-3" data-i18n="routes_title">«من ياتو ناحية؟» — طرق تعاطي الكوكايين والهيروين</h3>
+        <div class="overflow-x-auto border border-stone-700 bg-[#17120e]">
+          <table class="w-full text-xs sm:text-sm text-start">
+            <thead>
+              <tr class="bg-stone-900 text-orange-300 border-b border-stone-700 font-bold">
+                <th class="py-2.5 px-3 text-start" data-i18n="th_route">المسار</th>
+                <th class="py-2.5 px-3 text-start" data-i18n="th_onset">بدء التأثير</th>
+                <th class="py-2.5 px-3 text-start" data-i18n="th_risk">خطر العدوى</th>
+              </tr>
+            </thead>
+            <tbody id="routesBody" class="divide-y divide-stone-800"></tbody>
+          </table>
+        </div>
+        <p class="text-[11px] text-stone-400 mt-2" data-i18n="routes_source">المصدر: NIDA / NIH وUF Health. غش الهيروين بالفنتانيل شمل 82% من وفيات الهيروين عام 2024 (DEA 2025).</p>
+      </div>
+    </section>
+
+    <!-- CLINICAL / MEDICAL COLUMN -->
+    <section id="clinical" class="band-clinical p-6 sm:p-10 space-y-8">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-sky-700" data-i18n="clin_eyebrow">الأدلة الطبية والسريرية — WHO / CDC / PMC</p>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-950 mt-1" data-i18n="clin_title">التوثيق الطبي وانتقال الفيروسات والأمراض</h2>
+        <p class="text-sm text-slate-700 mt-2 leading-relaxed" data-i18n="clin_desc">صور طبية حقيقية أرفقها الباحث، إلى جانب ملخصات علمية لطرق انتقال الفيروسات المنقولة بالدم والأمراض المنقولة جنسياً مثل السيلان.</p>
+      </div>
+
+      <!-- User's Real Attached Photos Grid -->
+      <div class="grid sm:grid-cols-2 gap-4">
+        <figure class="card-flat-clinical overflow-hidden">
+          <img src="assets/surgery_team.jpg" alt="Real surgical team in operating room" class="w-full h-56 object-cover cursor-pointer" data-lightbox="assets/surgery_team.jpg" data-caption="غرفة عمليات وفريق جراحي حقيقي — تعقيم الأدوات لمنع العدوى الدموية" />
+          <figcaption class="px-3 py-2 text-xs text-slate-700 border-t border-slate-200 font-semibold" data-i18n="surg_cap">صورة حقيقية: فريق جراحي ومعايير التعقيم الصارمة.</figcaption>
+        </figure>
+        <figure class="card-flat-clinical overflow-hidden">
+          <img src="assets/pulse_points.jpg" alt="Pulse points clinical nursing assessment" class="w-full h-56 object-contain bg-white cursor-pointer" data-lightbox="assets/pulse_points.jpg" data-caption="نقاط النبض الشريانية — التقييم السريري للتمريض" />
+          <figcaption class="px-3 py-2 text-xs text-slate-700 border-t border-slate-200 font-semibold" data-i18n="pulse_cap">مرجع سريري: نقاط النبض الشريانية (التقييم التمريضي).</figcaption>
+        </figure>
+      </div>
+
+      <!-- Pathway Tabs -->
+      <div>
+        <div class="flex flex-wrap gap-1.5 mb-3">
+          <button type="button" data-pathway="needles" class="tab-btn active" data-i18n="tab_needles">مشاركة الإبر</button>
+          <button type="button" data-pathway="cocaine" class="tab-btn" data-i18n="tab_cocaine">الاستنشاق والكوكايين</button>
+          <button type="button" data-pathway="sti" class="tab-btn" data-i18n="tab_sti">السيلان</button>
+          <button type="button" data-pathway="myths" class="tab-btn" data-i18n="tab_myths">طرق لا تنقل HCV</button>
+        </div>
+        <div id="pathwayBox" class="card-flat-clinical"></div>
+      </div>
+
+      <!-- Key Pathogens Compact Grid -->
+      <div id="infectionGrid" class="grid sm:grid-cols-2 gap-4"></div>
+
+      <!-- Realistic Flat Analytics -->
+      <div id="analytics" class="space-y-4 pt-2">
+        <h3 class="text-xl font-black text-slate-950 border-b border-slate-300 pb-2" data-i18n="data_title">التحليلات البيانية الموثقة</h3>
+        <div class="card-flat-clinical p-4">
+          <h4 class="text-xs font-extrabold text-slate-800 mb-2" data-i18n="chart1_title">عبء التهاب الكبد C المزمن حسب أقاليم WHO (مليون شخص)</h4>
+          <div class="relative h-56"><canvas id="hcvChart"></canvas></div>
+        </div>
+        <div class="card-flat-clinical p-4">
+          <h4 class="text-xs font-extrabold text-slate-800 mb-2" data-i18n="chart2_title">أثر توفر الإبر المعقمة على المشاركة والتخلص الآمن (CDC %)</h4>
+          <div class="relative h-56"><canvas id="sspChart"></canvas></div>
+        </div>
+        <div class="card-flat-clinical p-4">
+          <h4 class="text-xs font-extrabold text-slate-800 mb-2" data-i18n="chart3_title">مؤشرات المخاطر والعدوى الجنسية المؤكدة حسب النمط (PMC %)</h4>
+          <div class="relative h-56"><canvas id="stiChart"></canvas></div>
+        </div>
+      </div>
+
+      <!-- Flat Quiz -->
+      <div id="quiz" class="card-flat-clinical p-5">
+        <h3 class="text-lg font-black text-slate-950 mb-3 border-b border-slate-200 pb-2" data-i18n="quiz_title">اختبار قصير في علم الأوبئة</h3>
+        <div id="quizBox"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="split-seam-bar"></div>
+
+  <footer class="site-header py-6 px-4 sm:px-6 text-white">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+      <div class="font-bold" data-i18n="footer_host">من ياتو ناحية؟ — إعداد وتقديم: محمد محمود الريح</div>
+      <div class="text-white/80" data-i18n="footer_sources">المصادر: NIDA • CDC • WHO • UNODC • DEA • PMC3923515</div>
+    </div>
+  </footer>
+
+  <!-- Plain Lightbox Modal -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-50 modal-bg flex items-center justify-center p-4">
+    <div class="relative max-w-4xl w-full bg-black border border-stone-600 p-3">
+      <div class="flex justify-between items-center text-white text-xs font-bold mb-2">
+        <span id="lightboxCap"></span>
+        <button type="button" id="closeLightboxBtn" class="px-3 py-1 bg-stone-800 border border-stone-500 text-white cursor-pointer">إغلاق</button>
+      </div>
+      <img id="lightboxImg" src="" alt="" class="w-full max-h-[78vh] object-contain" />
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
